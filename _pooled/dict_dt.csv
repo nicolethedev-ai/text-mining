@@ -1,0 +1,185 @@
+﻿term,group,ctx,source
+chuyển đổi số,chung,,seed
+ngân hàng số,chung,,seed
+số hóa,chung,,seed
+kỹ thuật số,chung,,seed
+công nghệ số,chung,,seed
+nền tảng số,chung,,seed
+giải pháp số,chung,,seed
+hệ sinh thái số,chung,,seed
+tự động hóa,chung,,seed
+digital,chung,,seed
+digital banking,chung,,seed
+kênh số,chung,,seed
+sản phẩm số,chung,,seed
+dịch vụ số,chung,,seed
+trí tuệ nhân tạo,ai_data,,seed
+học máy,ai_data,,seed
+machine learning,ai_data,,seed
+dữ liệu lớn,ai_data,,seed
+big data,ai_data,,seed
+phân tích dữ liệu,ai_data,,seed
+kho dữ liệu,ai_data,,seed
+data warehouse,ai_data,,seed
+data lake,ai_data,,seed
+khai phá dữ liệu,ai_data,,seed
+chatbot,ai_data,,seed
+trợ lý ảo,ai_data,,seed
+rpa,ai_data,,seed
+học sâu,ai_data,,seed
+deep learning,ai_data,,seed
+sinh trắc học,bao_mat,,seed
+ekyc,bao_mat,,seed
+chữ ký số,bao_mat,,seed
+định danh điện tử,bao_mat,,seed
+xác thực hai yếu tố,bao_mat,,seed
+an ninh mạng,bao_mat,,seed
+an toàn thông tin,bao_mat,,seed
+tấn công mạng,bao_mat,,seed
+otp,bao_mat,,seed
+mã hoá,bao_mat,,seed
+bảo mật dữ liệu,bao_mat,,seed
+thanh toán điện tử,thanh_toan,,seed
+thanh toán số,thanh_toan,,seed
+thanh toán không dùng tiền mặt,thanh_toan,,seed
+thanh toán không tiền mặt,thanh_toan,,seed
+ví điện tử,thanh_toan,,seed
+mã qr,thanh_toan,,seed
+thanh toán qr,thanh_toan,,seed
+thanh toán di động,thanh_toan,,seed
+thanh toán trực tuyến,thanh_toan,,seed
+cổng thanh toán,thanh_toan,,seed
+thẻ phi vật lý,thanh_toan,,seed
+thanh toán không tiếp xúc,thanh_toan,,seed
+contactless,thanh_toan,,seed
+internet banking,kenh_sanpham,,seed
+mobile banking,kenh_sanpham,,seed
+ebanking,kenh_sanpham,,seed
+ngân hàng điện tử,kenh_sanpham,,seed
+ngân hàng trực tuyến,kenh_sanpham,,seed
+ngân hàng di động,kenh_sanpham,,seed
+ứng dụng di động,kenh_sanpham,,seed
+open banking,kenh_sanpham,,seed
+open api,kenh_sanpham,,seed
+ngân hàng mở,kenh_sanpham,,seed
+mở tài khoản trực tuyến,kenh_sanpham,,seed
+vay trực tuyến,kenh_sanpham,,seed
+online banking,kenh_sanpham,,seed
+giao dịch trực tuyến,kenh_sanpham,,seed
+điện toán đám mây,ha_tang,,seed
+cloud,ha_tang,,seed
+blockchain,ha_tang,,seed
+core banking,ha_tang,,seed
+ngân hàng lõi,ha_tang,,seed
+microservices,ha_tang,,seed
+trung tâm dữ liệu,ha_tang,,seed
+hạ tầng công nghệ,ha_tang,,seed
+fintech,ha_tang,,seed
+iot,ha_tang,,seed
+hợp đồng thông minh,ha_tang,,seed
+dữ liệu phân tán,ha_tang,,seed
+điện toán biên,ha_tang,,seed
+cơ sở dữ liệu,ha_tang,,seed
+chuyển đổi,chung,số;mô hình;hệ thống;core;quy trình;vận hành;giao dịch,gán nhãn
+công nghệ,ha_tang,thông tin;số;đám mây;core;api;ngân hàng;hệ thống;kinh doanh;phần mềm,gán nhãn
+ứng dụng,kenh_sanpham,công nghệ;phần mềm;di động;app;ngân hàng số;số,gán nhãn
+dữ liệu,ai_data,lớn;big data;học máy;trí tuệ nhân tạo;khách hàng;hành vi;tập trung,gán nhãn
+nền tảng,ha_tang,thông tin;số;đám mây;core;api;ngân hàng;hệ thống;kinh doanh;phần mềm,gán nhãn
+banking,kenh_sanpham,core;mobile;internet;digital;open;kiosk;omni,gán nhãn
+tự động,chung,số;mô hình;hệ thống;core;quy trình;vận hành;giao dịch,gán nhãn
+điện tử,kenh_sanpham,ngân hàng;thanh toán;chữ ký;giao dịch;hóa đơn;hợp đồng;tài liệu,gán nhãn
+trực tuyến,kenh_sanpham,ngân hàng;giao dịch;thanh toán;mở tài khoản;dịch vụ;định danh,gán nhãn
+thanh toán,thanh_toan,không dùng tiền mặt;trực tuyến;điện tử;số;mã qr;ví điện tử;cổng;contactless,gán nhãn
+công nghệ thông tin,ha_tang,,gán nhãn
+hạ tầng,ha_tang,thông tin;số;đám mây;core;api;ngân hàng;hệ thống;kinh doanh;phần mềm,gán nhãn
+giải pháp,ha_tang,thông tin;số;đám mây;core;api;ngân hàng;hệ thống;kinh doanh;phần mềm,gán nhãn
+bảo mật,bao_mat,thông tin;dữ liệu;hệ thống;giao dịch;an ninh;mạng;điện tử;ekyc;sinh trắc,gán nhãn
+core,ha_tang,banking;hệ thống;thẻ;phần mềm;lõi,gán nhãn
+hệ sinh thái,chung,,gán nhãn
+an ninh,bao_mat,mạng;bảo mật;thông tin;hệ thống;an toàn,gán nhãn
+mobile,kenh_sanpham,banking;app;ngân hàng;ứng dụng;giao dịch,gán nhãn
+online,kenh_sanpham,banking;ngân hàng;giao dịch;tiết kiệm;mở tài khoản;thanh toán,gán nhãn
+data,ai_data,lớn;big data;warehouse;governance;platform;phân tích,gán nhãn
+tích hợp,ha_tang,thông tin;số;đám mây;core;api;ngân hàng;hệ thống;kinh doanh;phần mềm,gán nhãn
+internet,kenh_sanpham,banking;ngân hàng;giao dịch;kết nối,gán nhãn
+qr,thanh_toan,,gán nhãn
+nền tảng công nghệ,ha_tang,,gán nhãn
+di động,kenh_sanpham,ngân hàng;ứng dụng;thiết bị;thanh toán;app,gán nhãn
+phân tích,ai_data,dữ liệu;lớn;dự báo;hành vi;machine learning;khách hàng,gán nhãn
+xác thực,bao_mat,sinh trắc;ekyc;khuôn mặt;mã;otp;giao dịch;chữ ký,gán nhãn
+hệ thống core,ha_tang,,gán nhãn
+ứng dụng ngân hàng,kenh_sanpham,,gán nhãn
+động hóa,chung,,gán nhãn
+big,ai_data,,gán nhãn
+app,kenh_sanpham,mobile;ngân hàng;di động;ứng dụng,gán nhãn
+omni,kenh_sanpham,channel;hợp kênh;ngân hàng số;nền tảng,gán nhãn
+định danh,bao_mat,trực tuyến;điện tử;ekyc;khách hàng;tài khoản;sinh trắc,gán nhãn
+hệ thống công nghệ,ha_tang,,gán nhãn
+thông minh,ai_data,tài chính;giao dịch;báo cáo;giải pháp;trợ lý,gán nhãn
+nền tảng ngân hàng,kenh_sanpham,,gán nhãn
+api,ha_tang,,gán nhãn
+không dùng tiền mặt,thanh_toan,,gán nhãn
+chữ ký,bao_mat,số;điện tử;đồng;quy trình,gán nhãn
+giải pháp công nghệ,ha_tang,,gán nhãn
+giải pháp thanh toán,thanh_toan,,gán nhãn
+open,kenh_sanpham,api;banking;giao tiếp lập trình;mở,gán nhãn
+an toàn bảo mật,bao_mat,,gán nhãn
+kênh giao dịch,kenh_sanpham,số;điện tử;trực tuyến;mobile;internet,gán nhãn
+dịch vụ thanh toán,thanh_toan,,gán nhãn
+kênh ngân hàng,kenh_sanpham,số;điện tử;trực tuyến;di động,gán nhãn
+seamobile,thuong_hieu,,gán nhãn
+ebank,thuong_hieu,,gán nhãn
+không tiếp xúc,thanh_toan,,gán nhãn
+crm,ha_tang,,gán nhãn
+machine,ai_data,,gán nhãn
+ml,ai_data,,gán nhãn
+kênh thanh toán,thanh_toan,,gán nhãn
+trải nghiệm số,kenh_sanpham,,gán nhãn
+ứng dụng số,kenh_sanpham,,gán nhãn
+omni channel,kenh_sanpham,,gán nhãn
+los,ha_tang,,gán nhãn
+robot,ai_data,rpa;tự động hóa;quy trình;phần mềm,gán nhãn
+trắc học,bao_mat,,gán nhãn
+myvib,thuong_hieu,,gán nhãn
+core thẻ,ha_tang,,gán nhãn
+thực hiện chuyển đổi,chung,,gán nhãn
+genai,ai_data,,gán nhãn
+an ninh thông tin,bao_mat,,gán nhãn
+ngân hàng chuyển đổi,kenh_sanpham,,gán nhãn
+aws,ha_tang,,gán nhãn
+cđs,chung,,gán nhãn
+máy học,ai_data,,gán nhãn
+giao dịch thanh toán,thanh_toan,,gán nhãn
+process,ai_data,robotic;rpa;automation;quy trình,gán nhãn
+ocr,ai_data,,gán nhãn
+pci dss,bao_mat,,gán nhãn
+napas,thanh_toan,,gán nhãn
+automation,ai_data,robotic;rpa;process;tự động hóa;marketing,gán nhãn
+happy,thuong_hieu,,gán nhãn
+giải ngân online,kenh_sanpham,,gán nhãn
+technology,kenh_sanpham,martech;digital;it;công nghệ,gán nhãn
+iso,bao_mat,iec;27001;an toàn thông tin;bảo mật,gán nhãn
+dữ liệu số,ai_data,,gán nhãn
+thanh toán thẻ,thanh_toan,,gán nhãn
+vnpay,thuong_hieu,,gán nhãn
+chăm sóc khách hàng,ai_data,bot;auto;kênh số;ai;trợ lý,gán nhãn
+sinh trắc,bao_mat,học;khuôn mặt;xác thực;giao dịch;định danh,gán nhãn
+ipay,thuong_hieu,,gán nhãn
+hệ thống lõi,ha_tang,,gán nhãn
+nền tảng hạ tầng,ha_tang,,gán nhãn
+payment,thanh_toan,e-payment;hệ thống;thanh toán;điện tử,gán nhãn
+seanet,thuong_hieu,,gán nhãn
+nfc,bao_mat,,gán nhãn
+izimobile,thuong_hieu,,gán nhãn
+công nghệ bảo mật,bao_mat,,gán nhãn
+sms banking,kenh_sanpham,,gán nhãn
+công nghệ tự động,chung,,gán nhãn
+tài chính số,kenh_sanpham,hệ sinh thái;ngân hàng;dịch vụ;sản phẩm,gán nhãn
+công cụ phân tích,ai_data,,gán nhãn
+vikki,thuong_hieu,,gán nhãn
+ecosystem,kenh_sanpham,digital;số;hệ sinh thái;ngân hàng,gán nhãn
+momo,thuong_hieu,,gán nhãn
+oracle,ha_tang,,gán nhãn
+sinh thái số,chung,,gán nhãn
+quét mã,thanh_toan,,gán nhãn
+siêu cá nhân hóa,ai_data,,gán nhãn
