@@ -188,6 +188,10 @@ Panel gồm 254 quan sát của 27 ngân hàng và không cân bằng do năm th
 
 Bảng này được ghép với biến phụ thuộc và biến kiểm soát từ báo cáo tài chính theo `bank` và `year` để ước lượng mô hình hồi quy dữ liệu bảng ở bước tiếp theo.
 
+
+![Bảng Dữ Liệu](_pooled/review/dt_trend.png)
+
+
 ---
 
 ## 9. Hạn chế
