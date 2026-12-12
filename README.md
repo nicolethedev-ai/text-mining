@@ -242,6 +242,6 @@ Bảng này được ghép với biến phụ thuộc và biến kiểm soát t�
 
 - Bùi Huy Trung & Phạm Thị Tuyết (2025). Chuyển đổi số và rủi ro tài chính tại các ngân hàng thương mại: Bằng chứng thực nghiệm từ các ngân hàng thương mại Việt Nam. *Tạp chí Kinh tế - Luật và Ngân hàng*, 27(6), số 278, 27–40. https://doi.org/10.59276/JELB.2025.06.2931
 - Kriebel, J., & Debener, J. (2019). The effect of digital transformation on bank performance. SSRN. https://dx.doi.org/10.2139/ssrn.3461594
-- Monroe, B. L., Colaresi, M. P., & Quinn, K. M. (2008). Fightin' words: Lexical feature selection and evaluation for identifying the content of political conflict. *Political Analysis*, 16(4), 372–403.
-- Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. *Journal of the American Statistical Association*, 22(158), 209–212.
+- Monroe, B. L., Colaresi, M. P., & Quinn, K. M. (2008). Fightin' words: Lexical feature selection and evaluation for identifying the content of political conflict. *Political Analysis*, 16(4), 372–403. https://www.cambridge.org/core/services/aop-cambridge-core/content/view/81B3703230D21620B81EB6E2266C7A66/S1047198700002291a.pdf/fightin-words-lexical-feature-selection-and-evaluation-for-identifying-the-content-of-political-conflict.pdf
+- Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. *Journal of the American Statistical Association*, 22(158), 209–212. https://www.jstor.org/stable/2276774?seq=1
 - Cohen, J. (1960). A coefficient of agreement for nominal scales. *Educational and Psychological Measurement*, 20(1), 37–46.
